@@ -1,6 +1,7 @@
+<div align="center">
+
 # 🚀 HACKOVERFLOW 4.0 - Coming Soon
 
-<div align="center">
 
 ![HackOverflow](https://img.shields.io/badge/HackOverflow-4.0-FCB216?style=for-the-badge)
 ![React](https://img.shields.io/badge/React-19.2.0-61DAFB?style=for-the-badge&logo=react)
@@ -64,8 +65,8 @@ Make sure you have the following installed on your system:
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/HackOverflow-1-0/hackoverflow-4.0-coming-soon.git
-   cd hackoverflow-4.0-coming-soon
+   git clone https://github.com/Hackoverflow-Tech/HackOverflow-Coming-soon.git
+   cd hackOverflow-Coming-soon
    ```
 
 2. **Install dependencies**
@@ -135,7 +136,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - YouTube: [@hackoverflow_tech](https://www.youtube.com/@hackoverflow_tech)
 - Twitter/X: [@hackoverflow\_](https://x.com/hackoverflow_)
 - LinkedIn: [HackOverflow](https://www.linkedin.com/company/hack-overflow/)
-- GitHub: [@HackOverflow-1-0](https://github.com/HackOverflow-1-0)
+- GitHub: [@HackOverflow-1-0](https://github.com/Hackoverflow-Tech)
 
 <div align="center">
 
